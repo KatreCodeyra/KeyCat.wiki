@@ -11,9 +11,9 @@ Otsused:
 
 Ülesanded järgmiseks korraks:  
 1. Seame projekti põhja valmis (Maksim)  
-2. Katsetame Sublime Texti peal oma ideid:  
+2. Uurida Pythoni Clean Code reegleid ja leida mingi viis, kuidas seda enforce'da, nagu ESLint JavaScripti jaoks (Janne)  
+3. Katsetame Sublime Texti peal oma ideid:  
 * Uurime, kuidas teha Pythoniga pilt ainult kindlast programmist (Asko)  
 * Kui kiiresti saame peale klikki ekraanipildi tehtud ja kas see on piisavalt kiire (Margus)  
 * Kui kiiresti suudame sellelt pildilt tuvastada, kas ja mida klikiti (Hans)  
 * Uurime, kuidas kursori asukohta teada saada ja mille suhtes see tuleb (Katre)  
-3. Uurida Pythoni Clean Code reegleid ja leida mingi viis, kuidas seda enforce'da, nagu ESLint JavaScripti jaoks (Janne)
