@@ -1,6 +1,7 @@
 # 29. september 2016
 Participants: Asko, Hans, Katre, Margus
 
+
 Otsused:  
 * Iga arendus tuleb omaette harusse, kus sellele tehakse code review ja siis mergetakse defaulti  
 * Omavaheliseks suhtluseks kasutame Fleepi  
@@ -9,6 +10,7 @@ Otsused:
 * Testid  
 * Kasutame kõige uuemat stabiilset Pythonit
 * Alustame Sublime Textiga
+
 
 Ülesanded järgmiseks korraks:  
 * Seame projekti põhja valmis (Maksim)  
