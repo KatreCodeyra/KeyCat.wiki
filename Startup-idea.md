@@ -17,7 +17,8 @@ The user will be able to use custom shortcuts.
 
 The user will see statistics of their keyboard shortcut and mouse usage comparison.
 # Key non-functional requirements
-The program must display an alert within a second of a mouse click that can be performed via keyboard shortcut.  
+The program must display an alert within a second of a mouse click that can be performed via keyboard shortcut.
+
 The program must not be obtrusive, it must not break the user’s normal workflow (e.g. by forcing them to click a button in order to close the alert).
 # Technological solution
 We will be writing our code in Python. For catching events from input devices we will use xwininfo and xev tools. Xwininfo will give the name and id of the active window, of those the former can be used to find the list of shortcuts available for that window and the latter is needed for xev in order for it to know which window to watch. Xev will list all events from the keyboard and mouse, from which the necessary information must be filtered out and transformed to a usable format.
