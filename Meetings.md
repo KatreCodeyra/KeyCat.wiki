@@ -1,7 +1,7 @@
 # 29. september 2016
 Participants: Asko, Hans, Katre, Margus
 
-Otsused:
+Otsused:  
 1. Iga arendus tuleb omaette harusse, kus sellele tehakse code review ja siis mergetakse defaulti  
 2. Omavaheliseks suhtluseks kasutame Fleepi  
 3. Koodi kirjutamiseks on soovitatav PyCharm (tudengitele tasuta)  
