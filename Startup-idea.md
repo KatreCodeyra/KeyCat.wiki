@@ -4,14 +4,14 @@ The shortcuts that Shortcut Helper knows, will be program based. Since many user
 The user can also see statistics comparing their keyboard and mouse usage. This will give the user an overview of their progress and will also encourage them to improve.  
 These kinds of programs already exist, e.g. KeyRocket and AltMOUSE for Windows, Hotkey EVE and KeyCue for Mac. However, there are no programs like that for Linux. There is ShortcutFoo, which enables the user to practice shortcuts, however, this is done completely out of its normal context, as the user will simply see a text telling them which action to perform.
 # Target group
-Our target group consists on Linux users who wish to improve their keyboard shortcut knowledge and generally increase their keyboard usage at the expense of mouse usage. An example of such a user might be someone who works on their computer most of the day and wishes to spend less time moving their hand between the mouse and keyboard, as it can take a few moments to find the right place on the keyboard.
+Our target group consists on Linux users who wish to improve their keyboard shortcut knowledge and generally increase their keyboard usage at the expense of mouse usage. An example of such a user might be someone who works on their computer most of the day and wishes to spend less time moving their hand between the mouse and keyboard, as it can take a few moments to find the right place on the keyboard.  
 We will be searching for potential users from Linux forums and Linux subreddit.
 # Key functional requirements
-The program will display an alert in the bottom right corner of the screen when the user performs an action with the mouse that could be substituted with a keyboard shortcut.
-The user will be able to use custom shortcuts.
+The program will display an alert in the bottom right corner of the screen when the user performs an action with the mouse that could be substituted with a keyboard shortcut.  
+The user will be able to use custom shortcuts.  
 The user will see statistics of their keyboard shortcut and mouse usage comparison.
 # Key non-functional requirements
-The program must display an alert within a second of a mouse click that can be performed via keyboard shortcut.
+The program must display an alert within a second of a mouse click that can be performed via keyboard shortcut.  
 The program must not be obtrusive, it must not break the user’s normal workflow (e.g. by forcing them to click a button in order to close the alert).
 # Technological solution
 We will be writing our code in Python. For catching events from input devices we will use xwininfo and xev tools. Xwininfo will give the name and id of the active window, of those the former can be used to find the list of shortcuts available for that window and the latter is needed for xev in order for it to know which window to watch. Xev will list all events from the keyboard and mouse, from which the necessary information must be filtered out and transformed to a usable format.
