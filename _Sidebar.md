@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Startup idea]]
-* [[Project plan]]
+* [[First iteration]]
 * [[Meetings]]
