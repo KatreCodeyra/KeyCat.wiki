@@ -23,7 +23,7 @@ The program must not be obtrusive, it must not break the user’s normal workflo
 # Technological solution
 We will be writing our code in Python. For catching events from input devices we will use xwininfo and xev tools. Xwininfo will give the name and id of the active window, of those the former can be used to find the list of shortcuts available for that window and the latter is needed for xev in order for it to know which window to watch. Xev will list all events from the keyboard and mouse, from which the necessary information must be filtered out and transformed to a usable format.
 
-SInce there are no proven benefits in regards of using keyboard over mouse or vice versa, we will need to find other ways to keep the users engrossed. For that reason we will bring in the principles of gamification.
+Since there are no proven benefits in regards of using keyboard over mouse or vice versa, we will need to find other ways to keep the users engrossed. For that reason we will bring in the principles of gamification.
 # Motivation for technological solution  
 Gamification is the act of taking game design elements and using them in non-game context. Most commonly that involves the scoring system. Our solution will be based on a research paper called “A User-Centered Theoretical Framework for Meaningful Gamification” by Scott Nicholson, 2012.
 
