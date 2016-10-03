@@ -1,7 +1,0 @@
-KeyCat is a program that works in the background, analyzing the user's keyboard and mouse actions. When KeyCat detects a mouse action that can also be performed with a keyboard, it shows a notification in the corner of the screen. In that notification is displayed a keyboard shortcut that can be used to achieve the same result. The notification will fade away on it's own, in order to not disrupt the normal workflow of the user. Over time the user will start remembering more shortcuts and become more proficient in using their keyboard.
-
-KeyCat holds a list of program specific shortcuts which can also be customized according to users' needs.
-
-Users can also view statistics on their keyboard and mouse usage, which will give them an overview of their progress and encourage further improvements.
-
-Although these kind of programs already, there are currently no programs like this for Linux, which is what we are going to change. Examples of currently existing programs: KeyRocket (Windows), AltMOUSE (Windows), Hotkey EVE (Mac), KeyCue (Mac).
