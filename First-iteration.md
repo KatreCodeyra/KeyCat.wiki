@@ -1,2 +1,2 @@
-[[Problem]]  
+(Idea)[Home]
 [[Target group]]
