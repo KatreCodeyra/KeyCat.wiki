@@ -1,4 +1,6 @@
 * [[Home]]
-* [[Startup idea]]
-* [[First iteration]]
+* Documentation
+* Grading
+  * [[Startup idea]]
+  * [[First iteration]]
 * [[Meetings]]
