@@ -1,0 +1,3 @@
+Our target group consists on Linux users who wish to improve their knowledge of keyboard shortcuts and to generally use their keyboard more. An example of such user might be someone who works on their computer most of the day and feels like they are losing time moving their hand back and forth between keyboard and mouse, as it can take a few moments to find the right position on keyboard again.
+
+In order to find potential customers we will create an account on Reddit and/or Linux forums to promote our product.
