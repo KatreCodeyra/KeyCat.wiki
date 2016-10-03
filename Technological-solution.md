@@ -1,4 +1,4 @@
-**Needs rewriting**
+_**Needs rewriting**_
 
 We will be writing our code in Python. For catching events from input devices we will use xwininfo and xev tools. Xwininfo will give the name and id of the active window, of those the former can be used to find the list of shortcuts available for that window and the latter is needed for xev in order for it to know which window to watch. Xev will list all events from the keyboard and mouse, from which the necessary information must be filtered out and transformed to a usable format.
 
