@@ -1,2 +1,1 @@
 [[Target group]]
-# Functional requirements
