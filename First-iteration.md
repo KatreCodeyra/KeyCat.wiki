@@ -1,2 +1,2 @@
-(Idea)[Home]
+[Idea](Home)  
 [[Target group]]
