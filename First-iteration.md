@@ -1,4 +1,4 @@
-[Idea](Home)  
+[Idea (Home)](Home)  
 [[Target group]]  
 [[Functional requirements]]  
 [[Non-functional requirements]]  
