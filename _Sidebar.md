@@ -1,4 +1,4 @@
-* [[Idea]]
+* [[Home]]
 * Documentation
   * [[Problem]]
   * [[Target group]]
