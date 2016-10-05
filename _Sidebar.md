@@ -7,6 +7,7 @@
   * [[Project plan]]
 * Research
   * [[Screenshot speed analysis]]
+  * [[Mouse positioning analysis]]
 * Grading
   * [[Startup idea]]
   * [[First iteration]]
