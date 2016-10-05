@@ -1,0 +1,1 @@
+I tested how Xev calculates mouse position. I found out that the top of the window has coordinates (0, 0), however, it is possible for these numbers to also be negative.
