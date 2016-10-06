@@ -14,6 +14,7 @@ Otsused:
 * Eeldame, et Sublime Text on ainus programm
 * Esialgu võtame ette ainult menüü, üritame algse versiooni valmis saada, siis täiendame edasi
 * _Performance_ ei ole alguses kõige suurem mure
+* Asko vaatab üle, kas dokumentatsioon on järgmiseks nädalaks korras
 
 # 29. september 2016
 Osalejad: Asko, Hans, Katre, Margus
