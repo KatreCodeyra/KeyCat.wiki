@@ -1,5 +1,6 @@
 # 06. oktoober 2016
 Osalejad: Asko, Hans, Katre, Maksim, Margus, Marko
+Kestus: 2h
 
 Ülevaade:
 * Hans ja Margus andsid ülevaate oma leidudest (_screenshotide_ tegemine, _screenshotilt_ teatud piltide leidmine)
@@ -18,6 +19,7 @@ Otsused:
 
 # 29. september 2016
 Osalejad: Asko, Hans, Katre, Margus
+Kestus: 2h
 
 Otsused:  
 * Iga arendus tuleb omaette harusse, kus sellele tehakse code review ja siis mergetakse defaulti  
