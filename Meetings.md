@@ -9,6 +9,12 @@ Osalejad: Asko, Hans, Katre, Maksim, Margus, Marko
 Otsused:
 * Meie jaoks ei ole oluline mitte raha teenimine, vaid oma programmi levitamine ning loodetavasti ka uute kogenud arendajate leidmine, kes aitaks projekti suuremaks kasvatada
 
+Ülesanded:
+* Hans täiendab Technological solutioni teksti
+* Eeldame, et Sublime Text on ainus programm
+* Esialgu võtame ette ainult menüü, üritame algse versiooni valmis saada, siis täiendame edasi
+* _Performance_ ei ole alguses kõige suurem mure
+
 # 29. september 2016
 Osalejad: Asko, Hans, Katre, Margus
 
