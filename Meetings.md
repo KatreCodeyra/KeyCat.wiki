@@ -1,12 +1,13 @@
 # 06. oktoober 2016
 Osalejad: Asko, Hans, Katre, Maksim, Margus, Marko
 
-Hans ja Margus andsid ülevaate oma leidudest.  
-Rääkisime sellest, mis on juba tehtud ja kuidas edasi minna. Projekti plaan on veel hägune, eesmärk on see selgemaks saada ja projektiga pihta hakata.  
-Arutasime seda, kuidas kasutajad meie programmi saavad kasutada.
+Ülevaade:
+* Hans ja Margus andsid ülevaate oma leidudest (_screenshotide_ tegemine, _screenshotilt_ teatud piltide leidmine)
+* Leidsime, et projekti plaan on veel hägune, eesmärk on see selgemaks saada ja projektiga pihta hakata
+* Arutasime seda, kuidas kasutajad meie programmi saavad kasutada, kuidas see neile võimalikult lihtsaks teha
 
 Otsused:
-* Otsustasime, et meie jaoks ei ole oluline mitte raha teenimine, vaid oma programmi levitamine ning loodetavasti ka uute kogenud arendajate leidmine, kes aitaks projekti suuremaks kasvatada.
+* Meie jaoks ei ole oluline mitte raha teenimine, vaid oma programmi levitamine ning loodetavasti ka uute kogenud arendajate leidmine, kes aitaks projekti suuremaks kasvatada
 
 # 29. september 2016
 Osalejad: Asko, Hans, Katre, Margus
