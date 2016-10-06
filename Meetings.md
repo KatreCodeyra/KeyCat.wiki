@@ -1,5 +1,5 @@
 # 06. oktoober 2016
-Osalejad: Asko, Hans, Katre, Maksim, Margus, Marko
+Osalejad: Asko, Hans, Katre, Maksim, Margus, Marko  
 Kestus: 2h
 
 Ülevaade:
@@ -18,7 +18,7 @@ Otsused:
 * Asko vaatab üle, kas dokumentatsioon on järgmiseks nädalaks korras
 
 # 29. september 2016
-Osalejad: Asko, Hans, Katre, Margus
+Osalejad: Asko, Hans, Katre, Margus  
 Kestus: 2h
 
 Otsused:  
