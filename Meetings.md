@@ -1,3 +1,9 @@
+# 06.october 2016
+Osalejad: Asko, Hans, Katre, Maksim, Margus, Marko
+
+Hans ja Margus andsid ülevaate oma leidudest. Rääkisime sellest, mis on juba tehtud ja kuidas edasi minna.
+
+
 # 29. september 2016
 Osalejad: Asko, Hans, Katre, Margus
 
