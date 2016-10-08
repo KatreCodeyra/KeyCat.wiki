@@ -12,10 +12,10 @@ Decisions:
 
 Tasks for the next time:
 * Hans will rewrite the text of [[Technological solution]]
-* Eeldame, et Sublime Text on ainus programm
-* Esialgu võtame ette ainult menüü, üritame algse versiooni valmis saada, siis täiendame edasi
-* _Performance_ ei ole alguses kõige suurem mure
-* Asko vaatab üle, kas dokumentatsioon on järgmiseks nädalaks korras
+* We will work on Sublime Text only in the beginning
+* We will focus on the menu and add other sections later
+* Performance is not the biggest concern in the beginning
+* Asko is responsible for making sure we have everything in order for the next deadline
 
 # 29. september 2016
 Participants: Asko, Hans, Katre, Margus  
