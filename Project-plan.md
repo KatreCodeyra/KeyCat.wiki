@@ -10,3 +10,4 @@
 All project communication will be in Fleep, in addition to weekly face to face meetings.
 
 # Work process
+Katre will be responsible for assigning the tasks. We all will work on implementation. All features will be in their own branch, where one team member (not the author) will review it. If the review passes then the branch gets merged into the default branch. Margus will be responsible for general this process. We will also write tests.
