@@ -8,3 +8,5 @@
 
 # Communication
 All project communication will be in Fleep, in addition to weekly face to face meetings.
+
+# Work process
