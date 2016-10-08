@@ -22,9 +22,9 @@ Participants: Asko, Hans, Katre, Margus
 Duration: 2h
 
 Decisions:  
-* Iga arendus tuleb omaette harusse, kus sellele tehakse code review ja siis mergetakse defaulti  
-* Omavaheliseks suhtluseks kasutame Fleepi  
-* Koodi kirjutamiseks on soovitatav PyCharm (tudengitele tasuta)  
+* Every development will be in it's own branch, where it will be reviewed and then merged to default branch
+* We will use Fleep for our conversations
+* PyCharm is the recommended IDE
 * Hiireklikkide tuvastamiseks kasutame programmi OpenCV, mis võimaldab teha pilditöötlust ja võrrelda pilte omavahel, selle abil saame aru, mida klikiti  
 * Testid  
 * Kasutame kõige uuemat stabiilset Pythonit
