@@ -31,8 +31,8 @@ Decisions:
 * We will start from Sublime Text
 
 Tasks for the next time:  
-* Seame projekti põhja valmis (Maksim)  
-* Uurida Pythoni Clean Code reegleid ja leida mingi viis, kuidas seda enforce'da, nagu ESLint JavaScripti jaoks (Janne)  
+* Setting up the project base (Maksim)  
+* Researching Pythoni Clean Code rules and finding a way to enforce it, like with ESLint for JavaScript (Janne)  
 * Uurime, kuidas teha Pythoniga pilt ainult kindlast programmist (Asko)  
 * Kui kiiresti saame peale klikki ekraanipildi tehtud ja kas see on piisavalt kiire (Margus)  
 * Kui kiiresti suudame sellelt pildilt tuvastada, kas ja mida klikiti (Hans)  
