@@ -3,12 +3,12 @@ Participants: Asko, Hans, Katre, Maksim, Margus, Marko
 Duration: 2h
 
 Overview:
-* Hans and Margus gave an overview of their findings (_screenshotide_ tegemine, _screenshotilt_ teatud piltide leidmine)
-* Leidsime, et projekti plaan on veel hägune, eesmärk on see selgemaks saada ja projektiga pihta hakata
-* Arutasime seda, kuidas kasutajad meie programmi saavad kasutada, kuidas see neile võimalikult lihtsaks teha
+* Hans and Margus gave an overview of their findings (taking screenshots and analysing them)
+* Decided that we should clear out the gray areas and start working on our project
+* Discussed how to make the installation of our program easier
 
-Otsused:
-* Meie jaoks ei ole oluline mitte raha teenimine, vaid oma programmi levitamine ning loodetavasti ka uute kogenud arendajate leidmine, kes aitaks projekti suuremaks kasvatada
+Decisions:
+* For us it is not important to earn money but rather to spread our program and hopefully find other experienced contributors
 
 Ülesanded:
 * Hans täiendab Technological solutioni teksti
