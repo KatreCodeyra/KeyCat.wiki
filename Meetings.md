@@ -25,10 +25,10 @@ Decisions:
 * Every development will be in it's own branch, where it will be reviewed and then merged to default branch
 * We will use Fleep for our conversations
 * PyCharm is the recommended IDE
-* Hiireklikkide tuvastamiseks kasutame programmi OpenCV, mis võimaldab teha pilditöötlust ja võrrelda pilte omavahel, selle abil saame aru, mida klikiti  
-* Testid  
-* Kasutame kõige uuemat stabiilset Pythonit
-* Alustame Sublime Textiga
+* We will use OpenCV for detecting mouseclicks
+* We will write tests  
+* We will use the current newest version of Python
+* We will start from Sublime Text
 
 Tasks for the next time:  
 * Seame projekti põhja valmis (Maksim)  
