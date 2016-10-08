@@ -33,7 +33,7 @@ Decisions:
 Tasks for the next time:  
 * Setting up the project base (Maksim)  
 * Researching Pythoni Clean Code rules and finding a way to enforce it, like with ESLint for JavaScript (Janne)  
-* Uurime, kuidas teha Pythoniga pilt ainult kindlast programmist (Asko)  
+* Finding out how to use Python to take a screenshot of only one program (Asko)  
 * Kui kiiresti saame peale klikki ekraanipildi tehtud ja kas see on piisavalt kiire (Margus)  
 * Kui kiiresti suudame sellelt pildilt tuvastada, kas ja mida klikiti (Hans)  
 * Uurime, kuidas kursori asukohta teada saada ja mille suhtes see tuleb (Katre)  
