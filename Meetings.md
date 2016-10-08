@@ -11,7 +11,7 @@ Decisions:
 * For us it is not important to earn money but rather to spread our program and hopefully find other experienced contributors
 
 Tasks for the next time:
-* Hans täiendab Technological solutioni teksti
+* Hans will rewrite the text of [[Technological solution]]
 * Eeldame, et Sublime Text on ainus programm
 * Esialgu võtame ette ainult menüü, üritame algse versiooni valmis saada, siis täiendame edasi
 * _Performance_ ei ole alguses kõige suurem mure
