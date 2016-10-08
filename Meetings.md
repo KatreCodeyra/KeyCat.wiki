@@ -2,8 +2,8 @@
 Participants: Asko, Hans, Katre, Maksim, Margus, Marko  
 Duration: 2h
 
-Ülevaade:
-* Hans ja Margus andsid ülevaate oma leidudest (_screenshotide_ tegemine, _screenshotilt_ teatud piltide leidmine)
+Overview:
+* Hans and Margus gave an overview of their findings (_screenshotide_ tegemine, _screenshotilt_ teatud piltide leidmine)
 * Leidsime, et projekti plaan on veel hägune, eesmärk on see selgemaks saada ja projektiga pihta hakata
 * Arutasime seda, kuidas kasutajad meie programmi saavad kasutada, kuidas see neile võimalikult lihtsaks teha
 
