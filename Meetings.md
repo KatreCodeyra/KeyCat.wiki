@@ -10,7 +10,7 @@ Overview:
 Decisions:
 * For us it is not important to earn money but rather to spread our program and hopefully find other experienced contributors
 
-Ülesanded:
+Tasks for the next time:
 * Hans täiendab Technological solutioni teksti
 * Eeldame, et Sublime Text on ainus programm
 * Esialgu võtame ette ainult menüü, üritame algse versiooni valmis saada, siis täiendame edasi
@@ -21,7 +21,7 @@ Decisions:
 Participants: Asko, Hans, Katre, Margus  
 Duration: 2h
 
-Otsused:  
+Decisions:  
 * Iga arendus tuleb omaette harusse, kus sellele tehakse code review ja siis mergetakse defaulti  
 * Omavaheliseks suhtluseks kasutame Fleepi  
 * Koodi kirjutamiseks on soovitatav PyCharm (tudengitele tasuta)  
@@ -30,7 +30,7 @@ Otsused:
 * Kasutame kõige uuemat stabiilset Pythonit
 * Alustame Sublime Textiga
 
-Ülesanded järgmiseks korraks:  
+Tasks for the next time:  
 * Seame projekti põhja valmis (Maksim)  
 * Uurida Pythoni Clean Code reegleid ja leida mingi viis, kuidas seda enforce'da, nagu ESLint JavaScripti jaoks (Janne)  
 * Uurime, kuidas teha Pythoniga pilt ainult kindlast programmist (Asko)  
