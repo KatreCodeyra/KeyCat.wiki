@@ -2,6 +2,8 @@ _**Needs rewriting**_
 
 We will be writing our code in Python. For catching events from input devices we will use xwininfo and xev tools. Xwininfo will give the name and id of the active window, of those the former can be used to find the list of shortcuts available for that window and the latter is needed for xev in order for it to know which window to watch. Xev will list all events from the keyboard and mouse, from which the necessary information must be filtered out and transformed to a usable format.
 
+In order to actually identify which button was clicked, we will use OpenCV. OpenCV is used for computer vision. In our program we will use it to analyze a screenshot of the given area where a button click happened. We'll try to match a template against the screenshot of the area. If we find a match for the template, where the click occurred, then we can conclude that the action, which is connected to the template, happened.
+
 Since there are no proven benefits in regards of using keyboard over mouse or vice versa, we will need to find other ways to keep the users engrossed. For that reason we will bring in the principles of gamification.
 
 Gamification is the act of taking game design elements and using them in non-game context. Most commonly that involves the scoring system. Our solution will be based on a research paper called “A User-Centered Theoretical Framework for Meaningful Gamification” by Scott Nicholson, 2012.
