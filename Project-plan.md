@@ -1,19 +1,47 @@
-# Roles
-* Asko Oruste - _functional manager_
-* Hans Miikael Uuspõld - _system analyst_
-* Janne Raudsepp - _public relations manager_
-* Katre Metsvahi - _team leader_
-* Maksim Lind - _system architect_
-* Margus Sibrits - _quality manager_
+## Roles
+* **Katre Metsvahi** - _Team Leader/Project Manager_
+* Asko Oruste - _Functionality Manager/System Analyst_
+* Hans Miikael Uuspõld - _System Analyst_
+* Janne Raudsepp - _PR Manager/System Analyst_
+* Maksim Lind - _System Architect_
+* Margus Sibrits - _QA Manager_
 
-# Communication
-All project communication will be in Fleep, in addition to weekly face to face meetings.
+## Communication means
+* Fleep
+* Weekly face-to-face meetings/stand-ups
 
-# Work process
-Katre will be responsible for assigning the tasks.
+## Work process
+### Build up/Workflow
+* Task manager (_create/assign/review_) - Katre Metsvahi
+* Implementation (_based on assigned tasks_) - Everyone
+* Testing (_writing/testing_) - Everyone
+* Code review manager (_validation_) - Margus Sibrits
+* Code review - Everyone except the author
+* End user testing (_meaning that the team members will mock end users_) - Everyone
+* New functionalities (_ideas/implementation_) - Asko Oruste/Hans Miikael Uuspõld/Janne Raudsepp/Maksim Lind
+* Gathering feedback/Promoting - Janne Raudsepp (_everyone when possible_)
+* Repeat! - Everyone
 
-We all will work on implementation. All features will be in their own branch, where one team member (not the author) will review it. If the review passes then the branch gets merged into the default branch. That is when the task will be considered DONE. Margus will be overseeing this process. We will also be writing tests.
+### MVP - Minimum Viable Product
+We consider our product to be an MVP and ready to be published and reviewed by target audience, when it works as expected for at least one program (_Sublime Text_)
+* _**Alternative**: When other developers are interested in our project, we could have and MVP after the first line of code is written!_
 
-We will consider our program ready for target group for review when it works as expected for at least one program (Sublime Text).
+### Feedback
+* Constant feedback from social media and promoted communities.
+* Simple Google Forms questionnaire/feedback.
+* Live-testing/feedback - inviting potential local area users to test our application live. (_user experience feedback_) 
 
-Feedback will be gathered from the forums where we will also be marketing our program.
+### Completed tasks/achievements
+* A task will be considered DONE, when it has successfully passed code review and has been merged into the default branch.
+* The application is considered DONE, when at least MVP has been released.
+
+### Marketing channels
+* Social media (_Facebook etc._)
+* Reddit
+* Linux communities
+* Local 'Linux friendly' start-ups/companies
+* Local 'Linux friendly' schools
+* _Possibly_ foreign 'Linux friendly' start-ups/companies 
+* _Possibly_ foreign 'Linux friendly' schools
+
+## Scope
