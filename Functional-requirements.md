@@ -1,5 +1,9 @@
-* The program will display an alert in the bottom right corner of the screen when the user performs an action with the mouse that could be substituted with a keyboard shortcut.
+##General description
+Keyboard shortcuts can boost any Linux user productivity. They just don't get the work done quickly, but also improve the efficiency of the workflow. KeyCat will give easy access to these shortcuts based on user mouse clicks and movements. 
 
-* The user will be able to use custom shortcuts.
-
-* The user will see statistics of their keyboard and mouse usage comparison.
+##Functional requirements
+* A keyboard shortcut alert will be displayed in the bottom right corner of the screen after user generated 'mouse click' action.
+* The user is able to use these displayed shortcuts. 
+* Displayed shortcuts are customizable to fit user specific needs (_if the user uses custom defined shortcuts_). 
+* The user is able to generate reports of comparison of their keyboard and mouse usage. 
+* Statistics of user behavior are shown to the user. 
