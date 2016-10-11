@@ -24,7 +24,7 @@
 
 ### MVP - Minimum Viable Product
 We consider our product to be an MVP and ready to be published and reviewed by target audience, when it works as expected for at least one program (_Sublime Text_)
-* _**Alternative**: When other developers are interested in our project, we could have and MVP after the first line of code is written!_
+* _**Alternative**: When other developers are interested in our project, we could have an MVP after the first line of code is written!_
 
 ### Feedback
 * Constant feedback from social media and promoted communities.
