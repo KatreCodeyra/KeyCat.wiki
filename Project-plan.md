@@ -18,4 +18,4 @@ We will also be writing tests.
 
 We will consider our program ready for target group for review when it works as expected for at least one program (Sublime Text).
 
-Feedback will be gathered from the forums where we will also do the advertising.
+Feedback will be gathered from the forums where we will also be marketing our program.
