@@ -22,7 +22,7 @@ Participants: Asko, Hans, Katre, Margus
 Duration: 2h
 
 Decisions:  
-* Every feature will be in it's own branch, where it will be reviewed and then merged to default branch
+* Every feature will be in its own branch, where it will be reviewed and then merged to default branch
 * We will use Fleep for our conversations
 * PyCharm is the recommended IDE
 * We will use OpenCV for detecting mouseclicks
@@ -32,7 +32,7 @@ Decisions:
 
 Tasks for the next time:  
 * Setting up the project base (Maksim)  
-* Researching Pythoni Clean Code rules and finding a way to enforce it, like with ESLint for JavaScript (Janne)  
+* Researching Python Clean Code rules and finding a way to enforce it, like with ESLint for JavaScript (Janne)  
 * Finding out how to use Python to take a screenshot of only one program (Asko)  
 * Finding out how long does it take to take a screenshot and if it is fast enough (Margus)  
 * Finding out how long it takes to analyze an image (Hans)  
