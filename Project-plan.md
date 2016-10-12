@@ -48,22 +48,3 @@ We consider our product to be an MVP and ready to be published and reviewed by t
 [First iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/1)  
 [Second iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/2)  
 [Third iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/3)
-* _[Database]_ Setting up a database - Maksim Lind
-* _[Database]_ Automatic updates in database - Maksim Lind
-* _[Front-end]_ Initial front-end design - Katre Metsvahi
-* _[Front-end]_ Initial front-end realization - Katre Metsvahi
-* _[Front-end]_ Notification animation - Katre Metsvahi
-* _[Detection]_ Linux strace - Asko Oruste
-* _[Detection]_ Capturing keyboard events - Asko Oruste
-* _[Detection]_ Analyzing keyboard shortcuts - Asko Oruste
-* _[Screenshot]_ Taking and saving a screenshot - Margus Sibrits
-* _[Image Analysis]_ Create templates - Hans Miikael Uuspõld (4 hours)
-* _[Image Analysis]_ Create template matching module with OpenCV - Hans Miikael Uuspõld (12 hours)
-* _[Image Analysis]_ Optimize template matching in OpenCV - Hans Miikael Uuspõld (10 hours)
-* _[Image Analysis]_ Choose OpenCV algorithm for detection - Hans Miikael Uuspõld (4 hours)
-* _[Image Analysis]_ OpenCV image matching template threshold - Hans Miikael Uuspõld (4 hours)
-* _[Image Analysis]_ Coordinate recalculation based on scrollbar - Hans Miikael Uuspõld (10 hours)
-* _[Image Analysis]_ Text extraction from image - Hans Miikael Uuspõld (15 hours)
-* _[Statistics]_ Collecting data - Janne Raudsepp
-* _[Statistics]_ Using data - Janne Raudsepp
-* ...
