@@ -61,6 +61,7 @@ We consider our product to be an MVP and ready to be published and reviewed by t
 * _[Image Analysis]_ Choose OpenCV algorithm for detection - Hans Miikael Uuspõld (4 hours)
 * _[Image Analysis]_ OpenCV image matching template threshold - Hans Miikael Uuspõld (4 hours)
 * _[Image Analysis]_ Coordinate recalculation based on scrollbar - Hans Miikael Uuspõld (10 hours)
+* _[Image Analysis]_ Text extraction from image - Hans Miikael Uuspõld (15 hours)
 * _[Statistics]_ Collecting data - Janne Raudsepp
 * _[Statistics]_ Using data - Janne Raudsepp
 * ...
