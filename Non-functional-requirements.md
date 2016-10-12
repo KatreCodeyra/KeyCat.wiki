@@ -1,6 +1,6 @@
 ##Non-functional requirements (_measurable_)
 * Notifications are displayed within a **second** after a 'mouse click' action.
-* The user normal workflow will not be broken and is continuous.
+* User's normal workflow will not be broken and is continuous.
 * All notifications are on a neutral transparent background. 
 
 ##Non-functional requirements (_architectural_)
