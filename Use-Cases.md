@@ -1,4 +1,4 @@
-1. Use Case: Show shortcut alert upon mouse click
+1. Use Case: **Show shortcut alert upon mouse click**
 2. Task ID:
 3. Primary actor: User, KeyCat software
 4. Precondition: KeyCat and Sublime text editor are running
@@ -17,7 +17,7 @@
 
 __
 
-1. Use Case: User performs displayed keyboard shortcut
+1. Use Case: **User performs displayed keyboard shortcut**
 2. Task ID:
 3. Primary actor: User, KeyCat software
 4. Precondition: The User has seen keyboard shortcut displayed at the end of Use Case 1
