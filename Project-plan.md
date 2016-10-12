@@ -45,6 +45,7 @@ We consider our product to be an MVP and ready to be published and reviewed by t
 * _Possibly_ foreign 'Linux friendly' schools
 
 ## Scope
+[Second iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/2)
 * _[Database]_ Setting up a database - Maksim Lind
 * _[Database]_ Automatic updates in database - Maksim Lind
 * _[Front-end]_ Initial front-end design - Katre Metsvahi
