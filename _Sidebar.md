@@ -2,6 +2,7 @@
 * Documentation
   * [[Target group]]
   * [[Functional requirements]]
+    * [[Use Cases]]
   * [[Non-functional requirements]]
   * [[Technological solution]]
   * [[Project plan]]
