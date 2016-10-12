@@ -55,12 +55,12 @@ We consider our product to be an MVP and ready to be published and reviewed by t
 * _[Detection]_ Capturing keyboard events - Asko Oruste
 * _[Detection]_ Analyzing keyboard shortcuts - Asko Oruste
 * _[Screenshot]_ Taking and saving a screenshot - Margus Sibrits
-* _[Image Analysis]_ Create templates - Hans Miikael Uuspõld
-* _[Image Analysis]_ Create template matching module with OpenCV - Hans Miikael Uuspõld
-* _[Image Analysis]_ Optimize template matching in OpenCV - Hans Miikael Uuspõld
-* _[Image Analysis]_ Choose OpenCV algorithm for detection - Hans Miikael Uuspõld
-* _[Image Analysis]_ OpenCV image matching template threshold - Hans Miikael Uuspõld
-* _[Image Analysis]_ Coordinate recalculation based on scrollbar - Hans Miikael Uuspõld
+* _[Image Analysis]_ Create templates - Hans Miikael Uuspõld (4 hours)
+* _[Image Analysis]_ Create template matching module with OpenCV - Hans Miikael Uuspõld (12 hours)
+* _[Image Analysis]_ Optimize template matching in OpenCV - Hans Miikael Uuspõld (10 hours)
+* _[Image Analysis]_ Choose OpenCV algorithm for detection - Hans Miikael Uuspõld (4 hours)
+* _[Image Analysis]_ OpenCV image matching template threshold - Hans Miikael Uuspõld (4 hours)
+* _[Image Analysis]_ Coordinate recalculation based on scrollbar - Hans Miikael Uuspõld (10 hours)
 * _[Statistics]_ Collecting data - Janne Raudsepp
 * _[Statistics]_ Using data - Janne Raudsepp
 * ...
