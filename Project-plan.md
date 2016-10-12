@@ -47,6 +47,7 @@ We consider our product to be an MVP and ready to be published and reviewed by t
 ## Scope
 [First iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/1)  
 [Second iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/2)
+[Third iteration](https://github.com/KatreMetsvahi/KeyCat/milestone/3)
 * _[Database]_ Setting up a database - Maksim Lind
 * _[Database]_ Automatic updates in database - Maksim Lind
 * _[Front-end]_ Initial front-end design - Katre Metsvahi
