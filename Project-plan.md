@@ -27,8 +27,8 @@ We consider our product to be an MVP and ready to be published and reviewed by t
 * _**Alternative**: When other developers are interested in our project, we could have an MVP after the first line of code is written!_
 
 ### Feedback
-* Constant feedback from social media and promoted communities.
-* Simple Google Forms questionnaire/feedback.
+* Constant feedback from social media and promoted communities
+* Simple Google Forms questionnaire/feedback
 * Live-testing/feedback - inviting potential local area users to test our application live. (_user experience feedback_) 
 
 ### Completed tasks/achievements
