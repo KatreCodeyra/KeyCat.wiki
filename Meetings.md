@@ -1,3 +1,15 @@
+# 13. oktoober 2016
+Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko  
+Duration: 2h
+
+Overview:
+* Discussed development progress
+
+Decisions:
+* Guesstimate is a good word and we will continue using it
+* Assigned tasks for next week
+* Hopefully eventually our program will start to grow on its own, with users adding their own favourite programs
+
 # 06. oktoober 2016
 Participants: Asko, Hans, Katre, Maksim, Margus, Marko  
 Duration: 2h
