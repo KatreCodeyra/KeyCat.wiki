@@ -1,6 +1,6 @@
-# 13. oktoober 2016
+# 13. October 2016
 Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko  
-Duration: 2h
+Duration: 1h
 
 Overview:
 * Discussed development progress
@@ -9,8 +9,10 @@ Decisions:
 * Guesstimate is a good word and we will continue using it
 * Assigned tasks for next week
 * Hopefully eventually our program will start to grow on its own, with users adding their own favourite programs
+* Once we have an initial working product we will start involving other people, but it should not be too early. We should have something presentable
+* Next time we will have: working input detection, working click detection for one button, working simple analysis, notification in a corner
 
-# 06. oktoober 2016
+# 06. October 2016
 Participants: Asko, Hans, Katre, Maksim, Margus, Marko  
 Duration: 2h
 
@@ -29,7 +31,7 @@ Tasks for the next time:
 * Performance is not the biggest concern in the beginning
 * Asko is responsible for making sure we have everything in order for the next deadline
 
-# 29. september 2016
+# 29. September 2016
 Participants: Asko, Hans, Katre, Margus  
 Duration: 2h
 
