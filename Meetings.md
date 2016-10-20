@@ -1,3 +1,18 @@
+# 20. October 2016
+Participants: Hans, Katre, Maksim, Margus, Marko
+Duration: 
+
+Overview:
+* Maksim worked on database and figured out what kind we need
+* Katre worked on notifications and concluded we should use the built in notification system
+* Margus worked on keyboard input and taking screenshots of a specific part of the screen
+* Hans worked on getting OpenCV to work. Initially tried to make it read text but that did not work so will proceed with template matching
+
+Decisions:
+* Figure out how to filter templates to improve speed
+
+Tasks for next time can be found under milestone 'Week 8'.
+
 # 13. October 2016
 Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko  
 Duration: 1h
