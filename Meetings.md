@@ -1,6 +1,6 @@
 # 20. October 2016
 Participants: Hans, Katre, Maksim, Margus, Marko
-Duration: 
+Duration: 2h
 
 Overview:
 * Maksim worked on database and figured out what kind we need
