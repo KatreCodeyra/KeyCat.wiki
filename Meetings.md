@@ -1,5 +1,5 @@
 # 20. October 2016
-Participants: Hans, Katre, Maksim, Margus, Marko
+Participants: Hans, Katre, Maksim, Margus, Marko  
 Duration: 2h
 
 Overview:
