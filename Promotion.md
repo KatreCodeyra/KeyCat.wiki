@@ -1,13 +1,13 @@
 ### Pre-prototype promotion
 
 Channels:
-* Various Linux communities and forums:
+1. Various Linux communities and forums:
 - 
 - 
 - 
-* Reddit
-* Social media
+2. Reddit
+3. Social media
 - 
 - 
 - 
-* Word of mouth
+4. Word of mouth
