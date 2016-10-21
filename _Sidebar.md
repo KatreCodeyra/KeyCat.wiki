@@ -13,3 +13,4 @@
   * [[Startup idea]]
   * [[First iteration]]
 * [[Meetings]]
+* [[Promotion]]
