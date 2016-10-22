@@ -10,6 +10,7 @@ Overview:
 
 Decisions:
 * Figure out how to filter templates to improve speed
+* Replaced Sublime Text with Google Chrome
 
 Tasks for next time can be found under milestone 'Week 8'.
 
