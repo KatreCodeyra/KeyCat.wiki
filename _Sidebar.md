@@ -9,6 +9,7 @@
 * Research
   * [[Screenshot speed analysis]]
   * [[Mouse positioning analysis]]
+  * [[Keyboard shortcuts]]
 * Grading
   * [[Startup idea]]
   * [[First iteration]]
