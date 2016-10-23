@@ -11,6 +11,7 @@ Overview:
 Decisions:
 * Figure out how to filter templates to improve speed
 * Replaced Sublime Text with Google Chrome
+* We will start promoting our program when we have an initial working version
 
 Tasks for next time can be found under milestone 'Week 8'.
 
