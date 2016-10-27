@@ -1,5 +1,5 @@
 # 27. October 2016
-Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko
+Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko  
 Duration:
 
 Overview:
