@@ -4,6 +4,7 @@ Duration:
 
 Overview:
 * We now have one working button
+* Problems with running the program
 
 Decisions:
 * Image recognition is fast, but we need to convert the screenshot first
