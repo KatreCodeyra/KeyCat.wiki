@@ -8,6 +8,7 @@ Overview:
 Decisions:
 * Image recognition is fast, but we need to convert the screenshot first
 * We should make the image black and white
+* We will save the templates in black and white as well
 
 # 20. October 2016
 Participants: Hans, Katre, Maksim, Margus, Marko  
