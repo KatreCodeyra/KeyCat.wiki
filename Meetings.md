@@ -1,3 +1,14 @@
+# 27. October 2016
+Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko
+Duration:
+
+Overview:
+* We now have one working button
+
+Decisions:
+* Image recognition is fast, but we need to convert the screenshot first
+* We should make the image black and white
+
 # 20. October 2016
 Participants: Hans, Katre, Maksim, Margus, Marko  
 Duration: 2h
