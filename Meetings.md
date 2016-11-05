@@ -1,5 +1,5 @@
 # 3. November 2016
-Participants: Hans, Katre, Maksim, Margus
+Participants: Hans, Katre, Maksim, Margus  
 Duration: 2h
 
 Overview:
