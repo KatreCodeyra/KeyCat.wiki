@@ -1,6 +1,16 @@
+# 3. November 2016
+Participants: Hans, Katre, Maksim, Margus
+Duration: 2h
+
+Overview:
+* We can now install our program using pip
+
+Decisions:
+* We now need to find a way to close the program
+
 # 27. October 2016
 Participants: Asko, Hans, Janne, Katre, Maksim, Margus, Marko  
-Duration:
+Duration: 2h
 
 Overview:
 * We now have one working button
