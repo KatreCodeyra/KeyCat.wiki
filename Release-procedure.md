@@ -1,7 +1,7 @@
+~~~
 Has to be once on each machine:
 1. Create a file ~/.pypirc
 This file holds your information for authenticating with PyPI, both the live and the test versions.
-
 [distutils]
 index-servers =
   pypi
@@ -38,6 +38,6 @@ Release procedure:
 	$ python setup.py sdist upload -r pypi
 
 
-~~~~~~~~~~~~~~
+
 How to remove tags:
 https://confluence.atlassian.com/bitbucket/how-do-i-remove-or-delete-a-tag-from-a-git-repo-282175551.html
