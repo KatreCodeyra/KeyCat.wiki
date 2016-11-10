@@ -1,3 +1,14 @@
+# 10. November 2016
+Participants: Asko, Katre, Maksim, Margus, Marko
+Duration: 2h
+
+Overview:
+* Program currently works for sure in Ubuntu and its different versions.
+
+Decisions:
+* Might be possible to listen to button click events, but it's not reliable. Will have to look into it.
+* Need to make installation easier for customers.
+
 # 3. November 2016
 Participants: Hans, Katre, Maksim, Margus  
 Duration: 2h
