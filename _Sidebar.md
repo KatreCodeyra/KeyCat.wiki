@@ -15,3 +15,4 @@
   * [[First iteration]]
 * [[Meetings]]
 * [[Promotion]]
+* [[Release procedure]]
