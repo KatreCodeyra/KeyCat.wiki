@@ -8,6 +8,7 @@
   * [[Non-functional requirements]]
   * [[Technological solution]]
   * [[Project plan]]
+  * [[Release notes]]
 * Research
   * [[Screenshot speed analysis]]
   * [[Mouse positioning analysis]]
@@ -19,4 +20,3 @@
 * [[Meetings]]
 * [[Promotion]]
 * [[Release procedure]]
-* [[Release notes for 2nd iteration]]
