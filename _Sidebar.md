@@ -8,6 +8,7 @@
   * [[Non-functional requirements]]
   * [[Technological solution]]
   * [[Project plan]]
+  * [[Scope]]
   * [[Release notes]]
 * Research
   * [[Screenshot speed analysis]]
