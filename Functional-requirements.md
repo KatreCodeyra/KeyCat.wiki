@@ -3,7 +3,7 @@ Keyboard shortcuts can boost any Linux user productivity. They don't just get th
 
 ##Functional requirements
 * A keyboard shortcut alert will be displayed in the bottom right corner of the screen after user generated 'mouse click' action. [[Use case|Use case: show alert]]
-* The user is able to use these displayed shortcuts. 
+* The user is able to use these displayed shortcuts. [[Use case|Use case: use shortcut]]
 * Displayed shortcuts can be customized to fit user-specific needs (_if the user uses custom defined shortcuts_). 
 * The user is able to generate reports of comparison of their keyboard and mouse usage. 
 * Statistics of user behavior are shown to the user. 
