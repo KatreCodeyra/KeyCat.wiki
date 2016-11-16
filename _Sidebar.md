@@ -16,4 +16,4 @@
 * [[Meetings]]
 * [[Promotion]]
 * [[Release procedure]]
-* [[Release notes]]
+* [[Release notes for 2nd iteration]]
