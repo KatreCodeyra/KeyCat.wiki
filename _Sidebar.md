@@ -2,8 +2,8 @@
 * Documentation
   * [[Target group]]
   * [[Functional requirements]]
-    * [[Use Cases]]
     * [[Use case: show alert]]
+    * [[Use case; use shortcut]]
   * [[Non-functional requirements]]
   * [[Technological solution]]
   * [[Project plan]]
