@@ -4,6 +4,7 @@
   * [[Functional requirements]]
     * [[Use case: show alert]]
     * [[Use case: use shortcut]]
+    * [[Use case: statistics]]
   * [[Non-functional requirements]]
   * [[Technological solution]]
   * [[Project plan]]
