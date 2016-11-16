@@ -4,7 +4,7 @@
 4. Precondition: KeyCat and Google Chrome editor are running
 5. PostConditions: Shortcut alert is displayed in the corner of the screen
 6. Basic Flow: 
-  1. User clicks something in Google Chrome editor.
+  1. User clicks something in Google Chrome menu.
   2. KeyCat recognizes what action was performed by the click.
   3. KeyCat matches performed action with a keyboard shortcut.
   4. KeyCat displays the keyboard shortcut alert in the corner of the screen.
