@@ -3,7 +3,7 @@
   * [[Target group]]
   * [[Functional requirements]]
     * [[Use case: show alert]]
-    * [[Use case; use shortcut]]
+    * [[Use case: use shortcut]]
   * [[Non-functional requirements]]
   * [[Technological solution]]
   * [[Project plan]]
