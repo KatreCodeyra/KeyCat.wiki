@@ -1,5 +1,5 @@
 1. Use Case: **Show shortcut alert upon mouse click**
-2. Task ID: [#8](../../issues/8), [#11](../../issues/11), [#13](../../issues/13), [#14](../../issues/14), [#15](../../issues/15), [#16](../../issues/16), [#27](../../issues/27), [#28](../../issues/28)
+2. Task ID: [#8](../issues/8), [#11](../../issues/11), [#13](../../issues/13), [#14](../../issues/14), [#15](../../issues/15), [#16](../../issues/16), [#27](../../issues/27), [#28](../../issues/28)
 3. Primary actor: User, KeyCat software
 4. Precondition: KeyCat and Google Chrome editor are running
 5. PostConditions: Shortcut alert is displayed in the corner of the screen
