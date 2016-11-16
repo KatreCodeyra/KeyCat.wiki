@@ -13,6 +13,7 @@
 * Grading
   * [[Startup idea]]
   * [[First iteration]]
+  * [[Second iteration]]
 * [[Meetings]]
 * [[Promotion]]
 * [[Release procedure]]
