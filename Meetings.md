@@ -8,6 +8,7 @@ Overview:
 Decisions:
 * Need to find a solution to different button lengths problem
 * Need to find a solution to keycodes problem
+* Need to add version numbers to required packages
 
 # 10. November 2016
 Participants: Asko, Hans, Katre, Maksim, Margus, Marko
