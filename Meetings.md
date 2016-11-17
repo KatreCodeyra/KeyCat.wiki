@@ -12,7 +12,7 @@ Decisions:
 * Need to make sure only one instance is running
 
 # 10. November 2016
-Participants: Asko, Hans, Katre, Maksim, Margus, Marko
+Participants: Asko, Hans, Katre, Maksim, Margus, Marko  
 Duration: 2h
 
 Overview:
