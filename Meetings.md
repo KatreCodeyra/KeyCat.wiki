@@ -10,6 +10,7 @@ Decisions:
 * Need to find a solution to keycodes problem
 * Need to add version numbers to required packages
 * Need to make sure only one instance is running
+* Need to make sure statistics are accessible even after version change
 
 # 10. November 2016
 Participants: Asko, Hans, Katre, Maksim, Margus, Marko  
