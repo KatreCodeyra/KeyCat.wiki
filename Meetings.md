@@ -1,5 +1,16 @@
+# 17. November 2016
+Participants: Katre, Hans, Maksim, Margus, Marko
+Duration: 
+
+Overview:
+* Set up a virtual machine for testing
+
+Decisions:
+* Need to find a solution to different button lengths problem
+* Need to find a solution to keycodes problem
+
 # 10. November 2016
-Participants: Asko, Katre, Maksim, Margus, Marko
+Participants: Asko, Hans, Katre, Maksim, Margus, Marko
 Duration: 2h
 
 Overview:
