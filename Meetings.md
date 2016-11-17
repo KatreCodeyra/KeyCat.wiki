@@ -1,6 +1,6 @@
 # 17. November 2016
 Participants: Katre, Hans, Maksim, Margus, Marko  
-Duration: 
+Duration: 102 min
 
 Overview:
 * Set up a virtual machine for testing
