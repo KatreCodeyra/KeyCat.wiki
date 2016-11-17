@@ -11,6 +11,7 @@ Decisions:
 * Need to add version numbers to required packages
 * Need to make sure only one instance is running
 * Need to make sure statistics are accessible even after version change
+* Datafile goes under home into a hidden folder
 
 # 10. November 2016
 Participants: Asko, Hans, Katre, Maksim, Margus, Marko  
