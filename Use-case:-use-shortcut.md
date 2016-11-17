@@ -5,5 +5,5 @@
 5. PostConditions: Action intended by user is performed in Google Chrome
 6. Basic Flow:
   1. User performs the keyboard shortcut (instead of doing mouse clicks)
-  2. Intended behaviour is seen from Sublime text editor
+  2. Intended behaviour is seen in Google Chrome
   3. KeyCat saves event statistics
