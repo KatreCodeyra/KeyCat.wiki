@@ -1,5 +1,5 @@
 # 17. November 2016
-Participants: Katre, Hans, Maksim, Margus, Marko
+Participants: Katre, Hans, Maksim, Margus, Marko  
 Duration: 
 
 Overview:
