@@ -1,6 +1,6 @@
 # 24. November 2016
 Participants: Katre, Hans, Maksim, Margus, Marko  
-Duration: 97
+Duration: 97 min
 
 Overview:
 * Found a way to count downloads
