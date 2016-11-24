@@ -1,3 +1,13 @@
+# 24. November 2016
+Participants: Katre, Hans, Maksim, Margus, Marko  
+Duration: 97
+
+Overview:
+* Found a way to count downloads
+
+Decisions:
+* Need more gamification
+
 # 17. November 2016
 Participants: Katre, Hans, Maksim, Margus, Marko  
 Duration: 102 min
