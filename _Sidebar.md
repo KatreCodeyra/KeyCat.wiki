@@ -9,7 +9,6 @@
   * [[Technological solution]]
   * [[Project plan]]
   * [[Scope]]
-  * [[Release notes]]
 * Research
   * [[Screenshot speed analysis]]
   * [[Mouse positioning analysis]]
