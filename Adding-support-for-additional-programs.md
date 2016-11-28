@@ -17,7 +17,12 @@ The shortcuts property refers to the shortkey codes that are used as a shortcut 
 ##An example of adding a new action to be detected by a program.
 
 First we open a window of the desired program which we want to add support for.
-Then we get the window name for the desired program using <INSERT A METHOD HERE>.
+Then we get the window name for the desired program using the command:
+     basename $(ll /proc/$(xprop _NET_WM_PID | awk "{print \$NF}")/exe | awk "{print \$NF}")
+Alternatively, if that doesn't work, then one could go into the code, open up the Python file "program_identifier.py", navigate to the method "_get_program_name_from_path" and add a print to that line like so:
+
+![](http://i.imgur.com/T89RtJ6.png)
+
 For our example it will be "firefox".
 After that we take a screenshot of the button that we want to add support for. It should be in its selected form(clicked, if it looks different than when selected).
 In this instance it will be the "New Private Window" button.
