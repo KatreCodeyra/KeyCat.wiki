@@ -18,10 +18,14 @@ The shortcuts property refers to the shortkey codes that are used as a shortcut 
 
 First we open a window of the desired program which we want to add support for.
 Then we get the window name for the desired program using the command:
+
      basename $(ll /proc/$(xprop _NET_WM_PID | awk "{print \$NF}")/exe | awk "{print \$NF}")
+
 Alternatively, if that doesn't work, then one could go into the code, open up the Python file "program_identifier.py", navigate to the method "_get_program_name_from_path" and add a print to that line like so:
 
 ![](http://i.imgur.com/T89RtJ6.png)
+
+And run the program from the terminal with the usual command "python keycat". When you click on a window, then the identifier will be printed out into the terminal.
 
 For our example it will be "firefox".
 After that we take a screenshot of the button that we want to add support for. It should be in its selected form(clicked, if it looks different than when selected).
