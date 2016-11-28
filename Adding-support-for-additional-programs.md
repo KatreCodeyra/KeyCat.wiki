@@ -1,0 +1,42 @@
+In order to add support for a new program a couple of things are needed - a bunch of button templates, the program name, shortcut key values.
+Button actions for a program are stored in a JSON array that is made of objects such as the one that follows:
+
+    {
+        "program": "chrome",
+        "templates": [
+              "data/buttons/chrome/new_tab_template.png",
+              "data/buttons/chrome/new_tab_button.png"
+         ],
+        "shortcuts": [[37, 28]]
+    }     
+
+The program property refers to the program window name.
+The templates array refers to the image templates of the button to detect.
+The shortcuts property refers to the shortkey codes that are used as a shortcut for the action. In the above example 37 refers to "LCtrl" and 28 refers to the "T" button. The keycodes can be seen in the "key_codes.py" file.
+
+##An example of adding a new action to be detected by a program.
+
+First we open a window of the desired program which we want to add support for.
+Then we get the window name for the desired program using <INSERT A METHOD HERE>.
+For our example it will be "firefox".
+After that we take a screenshot of the button that we want to add support for. It should be in its selected form(clicked, if it looks different than when selected).
+In this instance it will be the "New Private Window" button.
+![](http://i.imgur.com/TL46mBq.png)
+Save the image under your keycat project folder with the name you desire. I'm going to name it "private_window.png" and store it in a newly created folder called "firefox" under keycat/data/buttons/.
+When hovering over the button, Firefox tells us that the shortcut for this action is Ctrl + Shift + P. We need the keycode values for these buttons, so we can open up "key_codes.py" and look for the corresponding values in the list. We can see that LCtrl is 37, LShift is 50, P is 33.
+
+Now we're in a position where we have the program identifier, the icon for the button and the keycodes for the shortcuts. Open up buttons_config.json, add to the "buttons" array property an object like this:
+
+    {
+        "program": "firefox",
+        "templates": [
+              "data/buttons/firefox/private_window.png"
+         ],
+        "shortcuts": [[37, 50, 33]]
+    }   
+
+If your button has varying looks, then you can include them all in the array.
+The buttons_config.json file should look something like this now:
+![](http://i.imgur.com/vtK6MaX.png)
+(Currently have to delete the database.db file located under keycat/data when adding new buttons)
+Now when you run the program, it should understand when you click on the "New Private Window" button and pop up a notification informing you of the shortcut you could use instead.
