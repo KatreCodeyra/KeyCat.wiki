@@ -1,5 +1,5 @@
-In order to add support for a new program a couple of things are needed - a bunch of button templates, the program name, shortcut key values.
-Button actions for a program are stored in a JSON array that is made of objects such as the one that follows:
+In order to add support for a new program a couple of things are needed - a bunch of button templates, the program name and shortcut key values.
+Button actions for a program are stored in a JSON array that is made up of objects such as the one that follows:
 
     {
         "program": "chrome",
@@ -25,6 +25,9 @@ In this instance it will be the "New Private Window" button.
 ![](http://i.imgur.com/TL46mBq.png)
 
 Save the image under your keycat project folder with the name you desire. I'm going to name it "private_window.png" and store it in a newly created folder called "firefox" under keycat/data/buttons/.
+
+![](http://i.imgur.com/j8tnYiU.png)
+
 When hovering over the button, Firefox tells us that the shortcut for this action is Ctrl + Shift + P. We need the keycode values for these buttons, so we can open up "key_codes.py" and look for the corresponding values in the list. We can see that LCtrl is 37, LShift is 50, P is 33.
 
 Now we're in a position where we have the program identifier, the icon for the button and the keycodes for the shortcuts. Open up buttons_config.json, add to the "buttons" array property an object like this:
