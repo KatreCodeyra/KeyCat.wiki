@@ -23,6 +23,8 @@ Then we get the window name for the desired program using the command:
 
      basename $(ll /proc/$(xprop _NET_WM_PID | awk "{print \$NF}")/exe | awk "{print \$NF}")
 
+Once the above line is run a reticle will appear and once you click on a window, it will print its name out into the terminal.
+
 Alternatively, if that doesn't work, then one could go into the code, open up the Python file "program_identifier.py", navigate to the method "_get_program_name_from_path" and add a print to that line like so:
 
 ![](http://i.imgur.com/T89RtJ6.png)
