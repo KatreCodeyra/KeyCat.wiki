@@ -21,7 +21,9 @@ Then we get the window name for the desired program using <INSERT A METHOD HERE>
 For our example it will be "firefox".
 After that we take a screenshot of the button that we want to add support for. It should be in its selected form(clicked, if it looks different than when selected).
 In this instance it will be the "New Private Window" button.
+
 ![](http://i.imgur.com/TL46mBq.png)
+
 Save the image under your keycat project folder with the name you desire. I'm going to name it "private_window.png" and store it in a newly created folder called "firefox" under keycat/data/buttons/.
 When hovering over the button, Firefox tells us that the shortcut for this action is Ctrl + Shift + P. We need the keycode values for these buttons, so we can open up "key_codes.py" and look for the corresponding values in the list. We can see that LCtrl is 37, LShift is 50, P is 33.
 
