@@ -20,3 +20,4 @@
 * [[Meetings]]
 * [[Promotion]]
 * [[Release procedure]]
+* [[Adding support for additional programs]]
