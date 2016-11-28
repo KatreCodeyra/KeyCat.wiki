@@ -11,7 +11,9 @@ Button actions for a program are stored in a JSON array that is made up of objec
     }     
 
 The program property refers to the program window name.
+
 The templates array refers to the image templates of the button to detect.
+
 The shortcuts property refers to the shortkey codes that are used as a shortcut for the action. In the above example 37 refers to "LCtrl" and 28 refers to the "T" button. The keycodes can be seen in the "key_codes.py" file.
 
 ##An example of adding a new action to be detected by a program.
