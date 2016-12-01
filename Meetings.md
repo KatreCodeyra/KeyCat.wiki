@@ -1,5 +1,5 @@
 # 1. December 2016
-Participants: Asko, Katre, Hans, Janne, Maksim, Margus, Marko
+Participants: Asko, Katre, Hans, Janne, Maksim, Margus, Marko  
 Duration: 86 min
 
 Overview:
