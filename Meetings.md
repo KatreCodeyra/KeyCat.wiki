@@ -1,3 +1,10 @@
+# 1. December 2016
+Participants: Asko, Katre, Hans, Janne, Maksim, Margus, Marko
+Duration: 86 min
+
+Overview:
+* Program is basically ready. Need to add support for more programs apart from Chrome now.
+
 # 24. November 2016
 Participants: Katre, Hans, Maksim, Margus, Marko  
 Duration: 97 min
