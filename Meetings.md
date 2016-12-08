@@ -1,9 +1,9 @@
 # 8. Decemeber 2016
-Participants: Asko, Katre, Hans, Maksim  
+Participants: Asko, Katre, Hans, Maksim, Marko  
 Duration: 
 
 Decisions:
-* Everyone will take screenshots of one program for next week
+* (Almost) everyone will take screenshots of one program for next week
   * Katre takes galculator
   * Hans takes VLC
 
