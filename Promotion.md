@@ -47,3 +47,5 @@
 |Tegevus/Ülesanne|Sisu|Vastutaja|Tähtaeg|Ajaline hinngang (_estimated_)|Issue/Ülesande staatus|
 |---|---|---|:---:|---:|:---:|
 |**Kokku**||||**0h**||
+
+https://drive.google.com/drive/folders/0Bw2wvlSdRpnaOTU3cm80SU0zLVE?usp=sharing
