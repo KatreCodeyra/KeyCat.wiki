@@ -1,6 +1,6 @@
 # 8. Decemeber 2016
 Participants: Asko, Katre, Hans, Maksim, Marko  
-Duration: 
+Duration: 100min
 
 Overview:
 * We now have a website
