@@ -2,6 +2,9 @@
 Participants: Asko, Katre, Hans, Maksim, Marko  
 Duration: 
 
+Overview:
+* We now have a website
+
 Decisions:
 * We will take screenshots of more programs for next week
   * Katre takes galculator
