@@ -3,7 +3,7 @@ Participants: Asko, Katre, Hans, Maksim, Marko
 Duration: 
 
 Decisions:
-* (Almost) everyone will take screenshots of one program for next week
+* We will take screenshots of more programs for next week
   * Katre takes galculator
   * Hans takes VLC
 
