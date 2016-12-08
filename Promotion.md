@@ -48,4 +48,4 @@
 |---|---|---|:---:|---:|:---:|
 |**Kokku**||||**0h**||
 
-https://drive.google.com/drive/folders/0Bw2wvlSdRpnaOTU3cm80SU0zLVE?usp=sharing
+https://drive.google.com/open?id=0Bw2wvlSdRpnaOTU3cm80SU0zLVE
