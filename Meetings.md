@@ -5,7 +5,7 @@ Duration:
 Decisions:
 * Everyone will take screenshots of one program for next week
   * Katre takes galculator
-  * Hans takes Firefox
+  * Hans takes VLC
 
 # 1. December 2016
 Participants: Asko, Katre, Hans, Janne, Maksim, Margus, Marko  
