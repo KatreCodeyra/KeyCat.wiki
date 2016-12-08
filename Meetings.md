@@ -1,5 +1,5 @@
 # 8. Decemeber 2016
-Participants: Katre, Hans, Maksim  
+Participants: Asko, Katre, Hans, Maksim  
 Duration: 
 
 Decisions:
