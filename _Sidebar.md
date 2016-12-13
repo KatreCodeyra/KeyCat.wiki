@@ -20,4 +20,5 @@
 * [[Meetings]]
 * [[Promotion]]
 * [[Release procedure]]
+* [[Get download stats]]
 * [[Adding support for additional programs]]
