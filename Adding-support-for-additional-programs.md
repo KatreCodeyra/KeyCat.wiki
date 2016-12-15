@@ -4,6 +4,7 @@ Button actions for a program are stored in a JSON array that is made up of objec
     {
         "program": "chrome",
         "id": "chrome_new_tab",
+        "name": "New tab",
         "templates": [
               "data/buttons/chrome/new_tab_template.png",
               "data/buttons/chrome/new_tab_button.png"
@@ -14,6 +15,8 @@ Button actions for a program are stored in a JSON array that is made up of objec
 The program property refers to the program window name.
 
 The id property is a unique identifier given to the specific button. Can be anything, but for clarity it's best to do _program name_ + _button name_.
+
+The name property is for clarity.
 
 The templates array refers to the image templates of the button to detect.
 
@@ -59,10 +62,13 @@ Now we're in a position where we have the program identifier, the icon for the b
 
 If your button has varying looks, then you can include them all in the array.
 The buttons_config.json file should look something like this now:
+
 ![](http://i.imgur.com/Ewg0vmp.png)
+
 Finally you should include an empty **__init__.py** file in the newly created program's folder. This'll make sure that the new templates get initialized for your program. 
 Alternatively you can skip adding the file and simply delete your database.db file located under keycat/data instead.
 The final result should look like this in the file hierarchy:
+
 ![](http://i.imgur.com/CHx28Zx.png)
 
 Now when you run the program, it should understand when you click on the "New Private Window" button and pop up a notification informing you of the shortcut you could use instead.
