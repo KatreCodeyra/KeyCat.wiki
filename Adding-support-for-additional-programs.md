@@ -54,6 +54,7 @@ Now we're in a position where we have the program identifier, the icon for the b
     {
         "program": "firefox",
         "id": "firefox_private_window",
+        "name": "Private window",
         "templates": [
               "data/buttons/firefox/private_window.png"
          ],
