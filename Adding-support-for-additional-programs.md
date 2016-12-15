@@ -60,5 +60,7 @@ Now we're in a position where we have the program identifier, the icon for the b
 If your button has varying looks, then you can include them all in the array.
 The buttons_config.json file should look something like this now:
 ![](http://i.imgur.com/vtK6MaX.png)
-(Currently have to delete the database.db file located under keycat/data when adding new buttons)
+Finally you should include an empty **__init__.py** file in the newly created program's folder. This'll make sure that the new templates get initialized for your program. 
+Alternatively you can skip adding the file and simply delete your database.db file located under keycat/data instead.
+
 Now when you run the program, it should understand when you click on the "New Private Window" button and pop up a notification informing you of the shortcut you could use instead.
