@@ -3,6 +3,7 @@ Button actions for a program are stored in a JSON array that is made up of objec
 
     {
         "program": "chrome",
+        "id": "chrome_new_tab",
         "templates": [
               "data/buttons/chrome/new_tab_template.png",
               "data/buttons/chrome/new_tab_button.png"
@@ -11,6 +12,8 @@ Button actions for a program are stored in a JSON array that is made up of objec
     }     
 
 The program property refers to the program window name.
+
+The id property is a unique identifier given to the specific button. Can be anything, but for clarity it's best to do _program name_ + _button name_.
 
 The templates array refers to the image templates of the button to detect.
 
